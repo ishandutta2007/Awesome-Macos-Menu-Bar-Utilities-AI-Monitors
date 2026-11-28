@@ -1,60 +1,56 @@
-# Awesome-Macos-Menu-Bar-Utilities-AI-Monitors
+<div align="center">
 
-# Awesome-Macos-Menu-Bar-Utilities-AI-Monitors
+<p align="center">
+  <img src="./assets/banner.svg" alt="Awesome macOS Menu Bar Utilities and AI Monitors Banner" width="100%" />
+</p>
 
+# 🍏 Awesome macOS Menu Bar Utilities & AI Monitors
 
+> **The ultimate curated directory of top macOS menu bar utilities, local AI copilot assistants, LLM inference & spend monitors, icon managers, Spotlight-alternative launchers, and window managers.**
 
-Top Macos Menu Bar Utilities AI Monitors (Opensource) 🌟 Star if you like it! 🌟
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Macos-Menu-Bar-Utilities-AI-Monitors/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Macos-Menu-Bar-Utilities-AI-Monitors?style=social" alt="GitHub Stars" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Macos-Menu-Bar-Utilities-AI-Monitors/network/members"><img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-Macos-Menu-Bar-Utilities-AI-Monitors?style=social" alt="GitHub Forks" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Macos-Menu-Bar-Utilities-AI-Monitors/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-green.svg" alt="License: MIT" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
 
+<p align="center">
+  🌟 Star if you like it! • Comprehensive FOSS vs. SaaS Comparison • Daily Developer Workflow Boosters 🌟
+</p>
 
-
-A curated list of top macOS menu bar utilities, AI assistant & usage monitors, menu bar icon managers, Spotlight-style launchers, window managers, and clipboard/snippet tools—featuring commercial SaaS/Hosted & proprietary platforms alongside their open-source equivalents.
-
-
-
----
-
-
-
-## Table of Contents
-
-
-
-- [Sector Overview & Market Dynamics](#sector-overview--market-dynamics)
-
-- [SaaS/Hosted Platforms](#saashosted-platforms)
-
-- [Open-Source Equivalents & Tools](#open-source-equivalents--tools)
-
-  - [Menu Bar Icon Managers & Custom Status Bars](#menu-bar-icon-managers--custom-status-bars)
-
-  - [AI Monitors, LLM Usage Trackers & Menu Bar Copilots](#ai-monitors-llm-usage-trackers--menu-bar-copilots)
-
-  - [System Hardware & Resource Monitors](#system-hardware--resource-monitors)
-
-  - [Command Launchers, Clipboard Managers & Text Expanders](#command-launchers-clipboard-managers--text-expanders)
-
-  - [Window Management, Quick-Drop & Automation Utilities](#window-management-quick-drop--automation-utilities)
-
-- [Contributing](#contributing)
-
-
+</div>
 
 ---
 
+## 📑 Table of Contents
 
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [💼 SaaS & Commercial Hosted Platforms](#-saas--commercial-hosted-platforms)
+- [🔓 Open-Source Equivalents & Utilities (Ranked by Stars)](#-open-source-equivalents--utilities-ranked-by-stars)
+  - [🤖 AI Monitors, LLM Usage Trackers & Menu Bar Copilots](#-ai-monitors-llm-usage-trackers--menu-bar-copilots)
+  - [🖥️ System Hardware & Resource Telemetry Monitors](#-system-hardware--resource-telemetry-monitors)
+  - [🗂️ Menu Bar Icon Managers & Custom Status Bars](#-menu-bar-icon-managers--custom-status-bars)
+  - [🪟 Window Management, Quick-Drop & Productivity Utilities](#-window-management-quick-drop--productivity-utilities)
+  - [⌨️ Command Launchers, Clipboard Managers & Text Expanders](#-command-launchers-clipboard-managers--text-expanders)
+- [📈 Star History](#-star-history)
+- [💖 Support & Sponsorship](#-support--sponsorship)
+- [🤝 Contributing](#-contributing)
 
-## Sector Overview & Market Dynamics
+---
+
+## 📊 Sector Overview & Market Dynamics
 
 The global desktop utilities and system enhancement software market is valued at approximately **$7.8B - $8.4B** (projected to reach ~$11.2B by 2030 at a 7.5% CAGR), while the broader macOS software and application ecosystem exceeds **$33B**. The sector is **moderately fragmented**—long-tail utility categories (window tiling, status bar monitors, clipboard tools) are populated by solo indie hackers and open-source alternatives, while launcher platforms (Raycast, Alfred) and subscription bundles (MacPaw/Setapp) exhibit strong winner-take-most network effects and platform consolidation.
 
 ---
 
-## SaaS/Hosted Platforms
+## 💼 SaaS & Commercial Hosted Platforms
 
 Commercial, subscription-based, and proprietary macOS menu bar utilities, AI-powered command launchers, and app suites. Sorted by company scale (valuation / annual revenue, descending).
 
-| Product | Valuation / Revenue | Starting Price | Free Tier / Free Trial Limits | Description |
+| 🏷️ Product | 💰 Valuation / Revenue | 💳 Starting Price | 🎁 Free Tier / Free Trial Limits | 📝 Description |
 | :--- | :--- | :--- | :--- | :--- |
 | **[Raycast](https://raycast.com)** | ~$100M - $250M Valuation (~$48M raised; ~$5.2M ARR) | $8/month (billed annually) or $10/month | Free forever plan: 0 AI credits (no built-in AI), max 5 Notes, 3-month clipboard history limit, local only (no cloud sync) | Blazingly fast, extensible macOS launcher and menu bar command palette featuring Raycast AI, cloud sync, and custom extensions. |
 | **[CleanMyMac (MacPaw)](https://macpaw.com)** | ~$90M Annual Revenue (MacPaw target $100M+; ~$2B target valuation) | $34.95/year or $9.99/month (1 Mac) | No free forever plan; 7-day free trial with full access to all cleaning & maintenance modules (requires card / cancellation before 7 days) | Commercial macOS maintenance utility featuring a real-time menu bar health monitor for CPU, RAM, disk, battery, and network. |
@@ -69,112 +65,77 @@ Commercial, subscription-based, and proprietary macOS menu bar utilities, AI-pow
 
 ---
 
+## 🔓 Open-Source Equivalents & Utilities (Ranked by Stars)
 
+Free and open-source software (FOSS) macOS menu bar managers, native AI monitors, hardware telemetry tools, launchers, and window managers. Repositories in each section are sorted in descending order by GitHub stargazers count, with live star badges linking directly to their stargazers page.
 
-## Open-Source Equivalents & Tools
+### 🤖 AI Monitors, LLM Usage Trackers & Menu Bar Copilots
 
+* **[Ollama](https://github.com/ollama/ollama)** [![GitHub stars](https://img.shields.io/github/stars/ollama/ollama?style=social&color=white)](https://github.com/ollama/ollama/stargazers) - Get up and running with large language models locally. Includes a native macOS menu bar status icon to manage local inference engines, models, and server state.
+* **[Buzz](https://github.com/chidiwilliams/buzz)** [![GitHub stars](https://img.shields.io/github/stars/chidiwilliams/buzz?style=social&color=white)](https://github.com/chidiwilliams/buzz/stargazers) - Transcribe and translate audio offline on your personal computer powered by OpenAI Whisper and Whisper.cpp with menu bar controls and global shortcuts.
+* **[Enchanted](https://github.com/gluonfield/enchanted)** [![GitHub stars](https://img.shields.io/github/stars/gluonfield/enchanted?style=social&color=white)](https://github.com/gluonfield/enchanted/stargazers) - Sleek, native open-source macOS, iOS, and visionOS client for interacting with privately-hosted local models via Ollama.
+* **[macai](https://github.com/Renset/macai)** [![GitHub stars](https://img.shields.io/github/stars/Renset/macai?style=social&color=white)](https://github.com/Renset/macai/stargazers) - Native macOS desktop client designed to interface with ChatGPT, Claude, Gemini, Ollama, and OpenAI-compatible APIs in a lightweight Swift interface.
+* **[Whisper Dictation](https://github.com/foges/whisper-dictation)** [![GitHub stars](https://img.shields.io/github/stars/foges/whisper-dictation?style=social&color=white)](https://github.com/foges/whisper-dictation/stargazers) - Voice-to-text dictation client powered by OpenAI Whisper running from your menu bar for system-wide speech input.
 
+### 🖥️ System Hardware & Resource Telemetry Monitors
 
-Free and open-source software (FOSS) macOS menu bar managers, AI monitors, hardware telemetry apps, launchers, and window managers.
+* **[Stats](https://github.com/exelban/stats)** [![GitHub stars](https://img.shields.io/github/stars/exelban/stats?style=social&color=white)](https://github.com/exelban/stats/stargazers) - The premier open-source macOS system monitor in the menu bar displaying real-time CPU, GPU, Apple Silicon sensors, RAM, disk, battery, and network activity.
+* **[MonitorControl](https://github.com/MonitorControl/MonitorControl)** [![GitHub stars](https://img.shields.io/github/stars/MonitorControl/MonitorControl?style=social&color=white)](https://github.com/MonitorControl/MonitorControl/stargazers) - Control your external display brightness, contrast, and volume directly from the macOS menu bar or keyboard media keys via native DDC/CI.
+* **[eul](https://github.com/gao-sun/eul)** [![GitHub stars](https://img.shields.io/github/stars/gao-sun/eul?style=social&color=white)](https://github.com/gao-sun/eul/stargazers) - Clean, lightweight open-source macOS status monitoring app written in SwiftUI with dark mode support and customizable menu bar widgets.
+* **[AlDente (Core)](https://github.com/davidwernhart/AlDente)** [![GitHub stars](https://img.shields.io/github/stars/davidwernhart/AlDente?style=social&color=white)](https://github.com/davidwernhart/AlDente/stargazers) - Open-source battery charge limiter utility for macOS to preserve MacBook battery health and longevity.
+* **[MenuMeters](https://github.com/yujitach/MenuMeters)** [![GitHub stars](https://img.shields.io/github/stars/yujitach/MenuMeters?style=social&color=white)](https://github.com/yujitach/MenuMeters/stargazers) - Classic open-source CPU, memory, disk, and network monitoring tools ported to modern macOS and Apple Silicon.
 
+### 🗂️ Menu Bar Icon Managers & Custom Status Bars
 
+* **[Ice](https://github.com/jordanbaird/Ice)** [![GitHub stars](https://img.shields.io/github/stars/jordanbaird/Ice?style=social&color=white)](https://github.com/jordanbaird/Ice/stargazers) - Powerful, modern open-source macOS menu bar management tool built in Swift offering icon hiding, spacing, tinting, and search (top Bartender alternative).
+* **[xbar](https://github.com/matryer/xbar)** [![GitHub stars](https://img.shields.io/github/stars/matryer/xbar?style=social&color=white)](https://github.com/matryer/xbar/stargazers) - The open-source successor to BitBar—put the output from any script, API, or telemetry tool directly into your macOS menu bar.
+* **[Hidden Bar](https://github.com/dwarvesf/hidden)** [![GitHub stars](https://img.shields.io/github/stars/dwarvesf/hidden?style=social&color=white)](https://github.com/dwarvesf/hidden/stargazers) - Ultra-lightweight open-source macOS utility to hide and toggle secondary menu bar icons with a single click or keyboard shortcut.
+* **[SketchyBar](https://github.com/FelixKratz/SketchyBar)** [![GitHub stars](https://img.shields.io/github/stars/FelixKratz/SketchyBar?style=social&color=white)](https://github.com/FelixKratz/SketchyBar/stargazers) - Highly customizable, fast, scriptable open-source macOS status bar replacement with dynamic animations and modular plugins.
+* **[Dozer](https://github.com/Mortennn/Dozer)** [![GitHub stars](https://img.shields.io/github/stars/Mortennn/Dozer?style=social&color=white)](https://github.com/Mortennn/Dozer/stargazers) - Simple, open-source menu bar icon hider written in Swift for decluttering macOS status items.
+* **[SwiftBar](https://github.com/swiftbar/SwiftBar)** [![GitHub stars](https://img.shields.io/github/stars/swiftbar/SwiftBar?style=social&color=white)](https://github.com/swiftbar/SwiftBar/stargazers) - Powerful open-source macOS menu bar customization tool allowing you to turn any shell, Python, or Swift script output into live menu bar widgets.
 
-### Menu Bar Icon Managers & Custom Status Bars
+### 🪟 Window Management, Quick-Drop & Productivity Utilities
 
+* **[Rectangle](https://github.com/rxhanson/Rectangle)** [![GitHub stars](https://img.shields.io/github/stars/rxhanson/Rectangle?style=social&color=white)](https://github.com/rxhanson/Rectangle/stargazers) - Popular open-source macOS window management app written in Swift for moving and resizing windows via keyboard shortcuts and menu bar snap areas.
+* **[AeroSpace](https://github.com/nikitabobko/AeroSpace)** [![GitHub stars](https://img.shields.io/github/stars/nikitabobko/AeroSpace?style=social&color=white)](https://github.com/nikitabobko/AeroSpace/stargazers) - i3-inspired, ultra-fast open-source tiling window manager for macOS featuring a live workspace indicator in the menu bar.
+* **[Kap](https://github.com/wulkano/Kap)** [![GitHub stars](https://img.shields.io/github/stars/wulkano/Kap?style=social&color=white)](https://github.com/wulkano/Kap/stargazers) - Open-source screen recorder built with web technology featuring quick recording triggers and status bar controls.
+* **[Amethyst](https://github.com/ianyh/Amethyst)** [![GitHub stars](https://img.shields.io/github/stars/ianyh/Amethyst?style=social&color=white)](https://github.com/ianyh/Amethyst/stargazers) - Open-source automatic tiling window manager for macOS written in Swift modeled after xmonad with menu bar toggles.
+* **[Loop](https://github.com/MrKai77/Loop)** [![GitHub stars](https://img.shields.io/github/stars/MrKai77/Loop?style=social&color=white)](https://github.com/MrKai77/Loop/stargazers) - Sleek, open-source macOS window manager featuring a radial menu bar/cursor wheel and smooth window animations.
+* **[WWDC](https://github.com/insidegui/WWDC)** [![GitHub stars](https://img.shields.io/github/stars/insidegui/WWDC?style=social&color=white)](https://github.com/insidegui/WWDC/stargazers) - Unmatched macOS experience for watching Apple developer videos and session transcripts from the menu bar/dock.
+* **[AutoRaise](https://github.com/sbmpost/AutoRaise)** [![GitHub stars](https://img.shields.io/github/stars/sbmpost/AutoRaise?style=social&color=white)](https://github.com/sbmpost/AutoRaise/stargazers) - Auto-raise focus-follows-mouse utility for macOS with menu bar controls and customizable delay.
 
+### ⌨️ Command Launchers, Clipboard Managers & Text Expanders
 
-* **[StableBar (seb-graf)](https://github.com)** - Lightweight, open-source macOS menu bar manager written in Swift to keep your menu bar organized, clean, and reliable.
-
-* **[Ice](https://github.com)** - Powerful, modern open-source macOS menu bar management tool built in Swift offering icon hiding, spacing, tinting, and search (top Bartender alternative).
-
-* **[Hidden Bar](https://github.com)** - Ultra-lightweight, open-source macOS utility to hide and toggle secondary menu bar icons with a single click or shortcut.
-
-* **[Dozer](https://github.com)** - Simple, open-source menu bar icon hider written in Swift for decluttering macOS status items.
-
-* **[SketchyBar](https://github.com)** - Highly customizable, fast, scriptable open-source macOS status bar replacement with dynamic animations and modular plugins.
-
-* **[SwiftBar](https://github.com)** - Powerful open-source macOS menu bar customization tool allowing you to turn any shell, Python, or Swift script output into live menu bar widgets.
-
-
-
-### AI Monitors, LLM Usage Trackers & Menu Bar Copilots
-
-
-
-* **[Ollama (macOS Menu Bar App)](https://github.com)** - Official open-source local LLM runner featuring a native macOS menu bar status icon for managing local models and inference servers.
-
-* **[Enchanted](https://github.com)** - Sleek, native open-source SwiftUI macOS and iOS client for interacting with local Ollama and self-hosted AI models.
-
-* **[LlamaBar / Macai](https://github.com)** - Native open-source macOS Swift AI chat and monitoring clients for Ollama, LM Studio, and OpenAI-compatible APIs.
-
-* **[OpenAI / Anthropic Usage Bar Plugins (SwiftBar / xbar)](https://github.com)** - Open-source menu bar plugins displaying real-time LLM API token consumption, rate limits, and daily USD spend directly in the macOS top bar.
-
-* **[Whispering / Buzz (Menu Bar Voice AI)](https://github.com)** - Open-source offline speech-to-text transcription utility powered by OpenAI Whisper accessible via quick shortcuts and menu bar controls.
-
-
-
-### System Hardware & Resource Monitors
-
-
-
-* **[Stats](https://github.com)** - The premier open-source macOS system monitor in the menu bar displaying real-time CPU, GPU, Apple Silicon sensors, RAM, disk, battery, and network graphs.
-
-* **[eul](https://github.com)** - Clean, lightweight open-source macOS status monitoring app written in SwiftUI with dark mode support and customizable menu bar widgets.
-
-* **[MenuMeters (Open-Source Ports)](https://github.com)** - Classic open-source CPU, memory, disk, and network monitoring tools natively ported to modern macOS and Apple Silicon.
-
-* **[AlDente (Open-Source Core) / Batt](https://github.com)** - Open-source command-line and menu bar battery charge limiter utilities for preserving MacBook battery health.
-
-
-
-### Command Launchers, Clipboard Managers & Text Expanders
-
-
-
-* **[Maccy](https://github.com)** - Lightweight, blazingly fast open-source clipboard manager for macOS living in the menu bar with instant keyboard search.
-
-* **[Clipy](https://github.com)** - Open-source macOS clipboard extension and snippet manager accessible from the menu bar and global hotkeys.
-
-* **[Espanso](https://github.com)** - Privacy-first, cross-platform open-source text expander written in Rust with a native macOS menu bar status indicator and YAML snippets.
-
-* **[Sol](https://github.com)** - Fast, native open-source macOS launcher written in Swift/React Native offering Spotlight replacement, window management, and clipboard history.
-
-* **[Ulauncher / Onagre / Open-Source Launcher Alternatives (Monocle)](https://github.com)** - Open-source keyboard-first application launchers providing extensible plugin workflows without subscriptions.
-
-
-
-### Window Management, Quick-Drop & Automation Utilities
-
-
-
-* **[Rectangle](https://github.com)** - Popular open-source macOS window management app written in Swift for moving and resizing windows via keyboard shortcuts and menu bar snap areas.
-
-* **[AeroSpace](https://github.com)** - i3-inspired, ultra-fast open-source tiling window manager for macOS featuring a live workspace indicator in the menu bar.
-
-* **[Amethyst](https://github.com)** - Open-source automatic tiling window manager for macOS written in Swift modeled after xmonad.
-
-* **[Loop](https://github.com)** - Sleek, open-source macOS window manager featuring a radial menu bar/cursor wheel and smooth window animations.
-
-* **[Dropover Open Alternatives / Klack / MonitorControl](https://github.com)** - Open-source macOS menu bar utility controlling external monitor brightness, contrast, and volume natively via DDC/CI.
-
-* **[Itsycal](https://github.com)** - Tiny, open-source calendar widget living in the macOS menu bar synced with Apple Calendar events.
-
-
+* **[Maccy](https://github.com/p0deje/Maccy)** [![GitHub stars](https://img.shields.io/github/stars/p0deje/Maccy?style=social&color=white)](https://github.com/p0deje/Maccy/stargazers) - Lightweight, blazingly fast open-source clipboard manager for macOS living in the menu bar with instant keyboard search.
+* **[Espanso](https://github.com/espanso/espanso)** [![GitHub stars](https://img.shields.io/github/stars/espanso/espanso?style=social&color=white)](https://github.com/espanso/espanso/stargazers) - Cross-platform, privacy-first open-source text expander written in Rust with a native macOS menu bar status indicator and YAML snippets.
+* **[Clipy](https://github.com/Clipy/Clipy)** [![GitHub stars](https://img.shields.io/github/stars/Clipy/Clipy?style=social&color=white)](https://github.com/Clipy/Clipy/stargazers) - Open-source macOS clipboard extension and snippet manager accessible from the menu bar and global hotkeys.
+* **[Ulauncher](https://github.com/ulauncher/ulauncher)** [![GitHub stars](https://img.shields.io/github/stars/ulauncher/ulauncher?style=social&color=white)](https://github.com/ulauncher/ulauncher/stargazers) - Extensible keyboard-first application launcher providing customizable plugin workflows and menu bar quick-access.
+* **[Sol](https://github.com/ospfranco/sol)** [![GitHub stars](https://img.shields.io/github/stars/ospfranco/sol?style=social&color=white)](https://github.com/ospfranco/sol/stargazers) - Fast, native open-source macOS launcher written in Swift and React Native offering Spotlight replacement, window management, and clipboard history.
 
 ---
 
+## 📈 Star History
 
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Macos-Menu-Bar-Utilities-AI-Monitors&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Macos-Menu-Bar-Utilities-AI-Monitors&type=date&legend=top-left)
 
-## Contributing
+---
 
+## 💖 Support & Sponsorship
 
+If you find this curated list helpful for discovering great macOS utilities, AI copilot monitors, or productivity tools, please consider supporting the project:
 
-Contributions are welcome! Feel free to open a Pull Request to add more open-source macOS menu bar utilities, AI monitors, system telemetry widgets, or Swift productivity apps.
+- 🌟 **Star this repository** to help others discover it on GitHub!
+- 🍴 **Fork and share** the repo with friends, colleagues, and macOS enthusiasts.
+- ☕ **Buy me a coffee / Sponsor**: Support ongoing maintenance and new tools via the [GitHub Sponsors Dashboard](https://github.com/sponsors/ishandutta2007).
 
+Thank you for your generous support and encouragement! 🙌
 
+---
+
+## 🤝 Contributing
+
+Contributions are very welcome! Feel free to open a Pull Request to add more open-source macOS menu bar utilities, AI monitors, system telemetry widgets, or Swift productivity apps.
 
 1. Fork the repository.
-
-2. Add your project under the appropriate category with a concise description.
-
+2. Add your project under the appropriate category with a concise description and correct GitHub repository link.
 3. Submit a Pull Request.
