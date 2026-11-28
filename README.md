@@ -20,6 +20,8 @@ A curated list of top macOS menu bar utilities, AI assistant & usage monitors, m
 
 
 
+- [Sector Overview & Market Dynamics](#sector-overview--market-dynamics)
+
 - [SaaS/Hosted Platforms](#saashosted-platforms)
 
 - [Open-Source Equivalents & Tools](#open-source-equivalents--tools)
@@ -42,35 +44,28 @@ A curated list of top macOS menu bar utilities, AI assistant & usage monitors, m
 
 
 
+## Sector Overview & Market Dynamics
+
+The global desktop utilities and system enhancement software market is valued at approximately **$7.8B - $8.4B** (projected to reach ~$11.2B by 2030 at a 7.5% CAGR), while the broader macOS software and application ecosystem exceeds **$33B**. The sector is **moderately fragmented**—long-tail utility categories (window tiling, status bar monitors, clipboard tools) are populated by solo indie hackers and open-source alternatives, while launcher platforms (Raycast, Alfred) and subscription bundles (MacPaw/Setapp) exhibit strong winner-take-most network effects and platform consolidation.
+
+---
+
 ## SaaS/Hosted Platforms
 
+Commercial, subscription-based, and proprietary macOS menu bar utilities, AI-powered command launchers, and app suites. Sorted by company scale (valuation / annual revenue, descending).
 
-
-Commercial, subscription-based, and proprietary macOS menu bar utilities, AI-powered command launchers, and app suites.
-
-
-
-* **[Raycast](https://raycast.com)** - Blazingly fast, extensible macOS launcher and menu bar command palette featuring Raycast AI, cloud sync, and custom extensions.
-
-* **[Alfred](https://alfredapp.com)** - Award-winning proprietary productivity launcher for macOS with Powerpack workflows, clipboard history, snippets, and menu bar triggers.
-
-* **[Bartender](https://macbartender.com)** - Commercial macOS menu bar manager for hiding, rearranging, searching, and automating menu bar icons and triggers.
-
-* **[Setapp](https://setapp.com)** - Subscription-based curated suite bundling dozens of commercial macOS menu bar utilities, AI assistants, and system monitors.
-
-* **[CleanMyMac X (MacPaw)](https://macpaw.com)** - Commercial macOS maintenance utility featuring a real-time menu bar health monitor for CPU, RAM, disk, battery, and network.
-
-* **[Magnet](https://crowdcafe.com)** - Proprietary macOS window manager accessible via menu bar and hotkeys to snap, tile, and organize windows.
-
-* **[PopClip](https://popclip.app)** - Commercial macOS utility appearing upon text selection with instant actions, AI extensions, and menu bar controls.
-
-* **[Dropzone](https://aptonic.com)** - Proprietary macOS menu bar productivity app providing drag-and-drop grids for launching apps, moving files, and cloud uploads.
-
-* **[Hazel (Noodlesoft)](https://noodlesoft.com)** - Commercial automated file organization and rule-based folder monitoring engine running silently from the macOS menu bar.
-
-* **[TextExpander](https://textexpander.com)** - Cloud-synced SaaS snippet and text expansion utility accessible from the macOS menu bar across devices.
-
-
+| Product | Valuation / Revenue | Starting Price | Free Tier / Free Trial Limits | Description |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Raycast](https://raycast.com)** | ~$100M - $250M Valuation (~$48M raised; ~$5.2M ARR) | $8/month (billed annually) or $10/month | Free forever plan: 0 AI credits (no built-in AI), max 5 Notes, 3-month clipboard history limit, local only (no cloud sync) | Blazingly fast, extensible macOS launcher and menu bar command palette featuring Raycast AI, cloud sync, and custom extensions. |
+| **[CleanMyMac (MacPaw)](https://macpaw.com)** | ~$90M Annual Revenue (MacPaw target $100M+; ~$2B target valuation) | $34.95/year or $9.99/month (1 Mac) | No free forever plan; 7-day free trial with full access to all cleaning & maintenance modules (requires card / cancellation before 7 days) | Commercial macOS maintenance utility featuring a real-time menu bar health monitor for CPU, RAM, disk, battery, and network. |
+| **[TextExpander (Smile / Summit Partners)](https://textexpander.com)** | ~$41.4M Growth Equity (~$6.2M ARR) | $5/month (billed annually at $60/yr) or $6/month | Free forever plan: Capped at 5 active expanding snippets (1 swap allowed every 2 weeks), up to 5 team members; 30-day Enterprise trial upon signup | Cloud-synced SaaS snippet and text expansion utility accessible from the macOS menu bar across devices. |
+| **[Setapp (MacPaw)](https://setapp.com)** | ~$13.5M - $15M Annual ARR (~15% of MacPaw revenue) | $14.99/month (Mac plan, 1 Mac) or $107.88/year | No free forever plan; 7-day free trial with full access to 250+ curated Mac/iOS apps and 1,000 AI credits (requires payment method) | Subscription-based curated suite bundling dozens of commercial macOS menu bar utilities, AI assistants, and system monitors. |
+| **[Bartender (Applause / Surtees Studios)](https://macbartender.com)** | Acquired by Applause (~$1M - $3M estimated historical revenue) | $16.00 one-time purchase | No free forever plan; 4-week (28-day) full-featured unrestricted free trial, license prompt upon completion | Commercial macOS menu bar manager for hiding, rearranging, searching, and automating menu bar icons and triggers. |
+| **[Alfred (Running with Crayons)](https://alfredapp.com)** | Independent Bootstrapped (~$1M - $3M estimated ARR) | £34 (~$43 USD) one-time Powerpack license | Free forever plan: Basic app launch, web/file search, and calculator included; Workflows, Clipboard History, and Snippets locked behind Powerpack | Award-winning proprietary productivity launcher for macOS with Powerpack workflows, clipboard history, snippets, and menu bar triggers. |
+| **[Magnet (CrowdCafé)](https://crowdcafe.com)** | Independent Bootstrapped (~$500K - $1.5M cumulative revenue; 130k+ App Store reviews) | $4.99 one-time purchase (Mac App Store) | No free forever plan and no free trial; direct paid purchase on Mac App Store (family sharing eligible) | Proprietary macOS window manager accessible via menu bar and hotkeys to snap, tile, and organize windows. |
+| **[Hazel (Noodlesoft)](https://noodlesoft.com)** | Independent Micro-ISV (~$300K - $800K estimated ARR) | $42.00 one-time single-user license | 14-day free trial with full features (rule export disabled); after 14 days reverts to Demo Mode capped at 1 folder and max 2 rules total | Commercial automated file organization and rule-based folder monitoring engine running silently from the macOS menu bar. |
+| **[PopClip (Pilotmoon Software)](https://popclip.app)** | Independent Solo Micro-ISV (~$200K - $600K estimated ARR) | $12.00 one-time license (or included in Setapp) | Free forever trial capped at 250 text actions; unrestricted features during trial, reminder prompts shown after 250 actions | Commercial macOS utility appearing upon text selection with instant actions, AI extensions, and menu bar controls. |
+| **[Dropzone 4 (Aptonic)](https://aptonic.com)** | Independent Solo Micro-ISV (~$150K - $500K estimated ARR) | $1.99/month (or $35.00 lifetime license) | 14-day free trial of Pro with full integrations; reverts to limited free tier (Drop Bar and basic local file operations only; cloud/3rd-party actions locked) | Proprietary macOS menu bar productivity app providing drag-and-drop grids for launching apps, moving files, and cloud uploads. |
 
 ---
 
